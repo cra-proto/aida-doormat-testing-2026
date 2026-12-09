@@ -1,18 +1,31 @@
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js" integrity="sha384-rY/jv8mMhqDabXSo+UCggqKtdmBfd3qC2/KvyTDNQ6PcUJXaxK1tMepoQda4g5vB" crossorigin="anonymous"></script>
 <script src="{{ setting-resourcesBasePathWetboew }}/js/wet-boew{{ setting-minifiedSuffix }}.js"></script>
 <script src="{{ setting-resourcesBasePathTheme }}/js/theme{{ setting-minifiedSuffix }}.js"></script>
+{%- assign detourScripts = "" -%}
 {%- if page.script.first -%}
     {%- for js in page.script -%}
         {%- if js.first -%}
-            {% assign jsType = js.type %}
-            {% assign jsIntegrity = js.integrity %}
-            <script src="{{ js.src }}"{% if jsType %} type="{{ jsType }}"{% endif %}{% if jsIntegrity %} integrity="{{ jsIntegrity }}" crossorigin="anonymous"{% endif %}></script>
+            {%- if js.src contains "/core-prototype/source/scripts/" -%}
+                {%- assign detourScripts = detourScripts | append: js.src | append: "|||" -%}
+            {%- else -%}
+                {% assign jsType = js.type %}
+                {% assign jsIntegrity = js.integrity %}
+                <script src="{{ js.src }}"{% if jsType %} type="{{ jsType }}"{% endif %}{% if jsIntegrity %} integrity="{{ jsIntegrity }}" crossorigin="anonymous"{% endif %}></script>
+            {%- endif -%}
         {%- elsif js -%}
-            <script src="{{ js }}"></script>
+            {%- if js contains "/core-prototype/source/scripts/" -%}
+                {%- assign detourScripts = detourScripts | append: js | append: "|||" -%}
+            {%- else -%}
+                <script src="{{ js }}"></script>
+            {%- endif -%}
         {%- endif -%}
     {%- endfor -%}
 {%- elsif page.script -%}
-    <script src="{{ page.script }}"></script>
+    {%- if page.script contains "/core-prototype/source/scripts/" -%}
+        {%- assign detourScripts = detourScripts | append: page.script | append: "|||" -%}
+    {%- else -%}
+        <script src="{{ page.script }}"></script>
+    {%- endif -%}
 {%- endif -%}
 {% if page.testBanner == true or site.testBanner == true and page.testBanner != false %}
 {%- if i18nText-lang == "fr" -%}
@@ -20,7 +33,13 @@
 {%- elsif i18nText-lang == "en" -%}
 <!-- START of GitHub only scripts -->
 {%- endif -%}
-<script src="{{ site.url }}/core-prototype/source/scripts/git-dev-options-{%- if i18nText-lang == "fr" -%}f{%- elsif i18nText-lang == "en" -%}e{%- endif -%}.js"></script>
+{%- if detourScripts != "" -%}
+{%- assign detourScriptArray = detourScripts | split: "|||" -%}
+{%- for script in detourScriptArray -%}
+<script src="{{ script }}"></script>
+{%- endfor -%}
+{%- endif -%}
+<script src="{{ site.url }}/core-prototype/source/scripts/git-dev-options.js"></script>
 <script src="{{ site.url }}/core-prototype/resources/tools/tinymce/tinymce.min.js"></script>
 {%- if i18nText-lang == "fr" -%}
 <!-- FIN des scripts GitHub seulement -->

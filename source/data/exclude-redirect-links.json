@@ -1,9 +1,5 @@
 [
   {
-    "origin": "https://www.canada.ca/en/services/taxes.html",
-    "destination": "/aida-doormat-testing-2026/en/services/taxes.html"
-  },
-  {
     "origin": "https://www.canada.ca/en/services/taxes/income-tax.html",
     "destination": "/aida-doormat-testing-2026/en/services/taxes/income-tax.html"
   },
@@ -12,12 +8,12 @@
     "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/trust-administrators/t3-return.html"
   },
   {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html",
-    "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses.html",
+    "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses.html"
   },
   {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/file-gst-hst-return/how-file/get-gst-hst-access-code.html",
-    "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/file-gst-hst-return/how-file/get-gst-hst-access-code.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html",
+    "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html"
   },
   {
     "origin": "https://www.canada.ca/en/revenue-agency/services/charities-giving/giving-charity-information-donors.html",
@@ -36,8 +32,8 @@
     "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/services/impots.html",
-    "destination": "/aida-doormat-testing-2026/fr/services/impots.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll.html",
+    "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/businesses/topics/payroll.html"
   },
   {
     "origin": "https://www.canada.ca/fr/services/impots/impot-sur-le-revenu.html",
@@ -48,12 +44,12 @@
     "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/administrateurs-fiducies/declaration-t3.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises.html",
-    "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises.html"
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/entreprise-individuelle-societe-personnes/declarer-vos-revenus-depenses-entreprise.html",
+    "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/entreprises/sujets/entreprise-individuelle-societe-personnes/declarer-vos-revenus-depenses-entreprise.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/produire-declaration-tps-tvh/comment-produire-declaration/obtenir-code-acces-tps-tvh.html",
-    "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/produire-declaration-tps-tvh/comment-produire-declaration/obtenir-code-acces-tps-tvh.html"
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises.html",
+    "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises.html"
   },
   {
     "origin": "https://www.canada.ca/fr/agence-revenu/services/organismes-bienfaisance-dons/faire-bienfaisance-renseignements-a-intention-donateurs.html",
@@ -70,5 +66,25 @@
   {
     "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot.html",
     "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie.html",
+    "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/file-gst-hst-return/how-file/get-gst-hst-access-code.html",
+    "destination": "/aida-doormat-testing-2026/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/file-gst-hst-return/how-file/get-gst-hst-access-code.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/services/taxes.html",
+    "destination": "/aida-doormat-testing-2026/en/services/taxes.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/produire-declaration-tps-tvh/comment-produire-declaration/obtenir-code-acces-tps-tvh.html",
+    "destination": "/aida-doormat-testing-2026/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/produire-declaration-tps-tvh/comment-produire-declaration/obtenir-code-acces-tps-tvh.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/services/impots.html",
+    "destination": "/aida-doormat-testing-2026/fr/services/impots.html"
   }
 ]
